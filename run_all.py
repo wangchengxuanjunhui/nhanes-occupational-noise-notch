@@ -21,6 +21,10 @@ SCRIPTS = [
     "78_bias.py",
     "85_audio_qc.py",
     "86_selection.py",
+    "98_extra.py",
+    "99_mi_design.py",
+    "100_ipw.py",
+    "101_s5.py",
 ]
 
 for name in SCRIPTS:
