@@ -1,0 +1,7 @@
+data/*.XPT
+output/*.csv
+output/*.png
+output/*.tif
+__pycache__/
+*.pyc
+.venv/
