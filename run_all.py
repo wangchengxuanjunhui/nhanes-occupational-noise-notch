@@ -14,6 +14,8 @@ SCRIPTS = [
     "13_sensitivity.py",
     "14_final_numbers.py",
     "26_boot.py",
+    "39_deepen.py",
+    "40_joint.py",
 ]
 
 for name in SCRIPTS:
