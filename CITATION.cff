@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript."
+title: "Occupational noise exposure and the 4-kHz audiometric notch in US adults: a cross-sectional analysis of NHANES 2011-2016"
+authors:
+  - family-names: Wang
+    given-names: Chengxuan
+    orcid: "https://orcid.org/0009-0002-9609-2968"
+date-released: 2026-12-10
+license: MIT
