@@ -18,6 +18,7 @@ SCRIPTS = [
     "40_joint.py",
     "62_robustness.py",
     "63_mi.py",
+    "78_bias.py",
 ]
 
 for name in SCRIPTS:
